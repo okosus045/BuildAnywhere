@@ -113,7 +113,7 @@ class App:
         self._field_label(left, 'Executable / interpreter', 3)
         ttk.Entry(left, textvariable=self.program).grid(row=4, column=0, columnspan=2, sticky='ew')
         self._field_label(left, 'Arguments  /  one argument per line (no shell)', 5)
-        self.args = tk.Text(left, height=3, relief='flat', background=BG, foreground=TEXT,
+        self.args = tk.Text(left, height=3, width=35, relief='flat', background=BG, foreground=TEXT,
                             insertbackground=TEXT, padx=8, pady=6, font=('Consolas', 10), wrap='none')
         self.args.grid(row=6, column=0, columnspan=2, sticky='ew')
         self.args.insert('1.0', '-m\npytest')
@@ -156,7 +156,7 @@ class App:
         output_frame.grid(row=4, column=0, columnspan=2, sticky='nsew')
         output_frame.columnconfigure(0, weight=1)
         output_frame.rowconfigure(0, weight=1)
-        self.output = tk.Text(output_frame, relief='flat', background=BG, foreground=TEXT, padx=9, pady=9,
+        self.output = tk.Text(output_frame, width=45, relief='flat', background=BG, foreground=TEXT, padx=9, pady=9,
                               font=('Consolas', 10), wrap='word', state='disabled', height=5)
         scroll = ttk.Scrollbar(output_frame, orient='vertical', command=self.output.yview)
         self.output.configure(yscrollcommand=scroll.set)

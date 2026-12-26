@@ -66,3 +66,5 @@ python -m unittest discover -s tests -v
 19 tests cover actual subprocess invocation, path-sensitive failure, untouched source, missing binaries, timeout, output truncation, env filtering, copy size, link handling, report safety, namespace verification, cancellation and GUI input/controller. On Linux/Python 3.12: 18 passed, one native-window smoke test skipped (cloud has no display). Actual offline run verified a distinct network namespace with only loopback listed in `/proc/net/dev`. The CI matrix is included for further platform verification. Live offline enforcement requires host support and may be refused. Windows/macOS real execution and desktop rendering have not yet been verified here.
 
 MIT license.
+
+**Windows UI QA:** native Tk 9.0 window creation and hidden geometry checks passed after a layout adjustment (1295×679 → 747×679 natural requested size). Visible layout has not yet been inspected.
